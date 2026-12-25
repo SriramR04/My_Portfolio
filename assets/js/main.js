@@ -36,7 +36,7 @@
     if (!target) return;
     event.preventDefault();
     target.scrollIntoView({ behavior: "smooth", block: "start" });
-    history.replaceState(null, "", link.getAttribute("href"));
+    history.replaceState(null, "", location.pathname + location.search);
     closeMenu();
   }));
   const sections = Array.from(document.querySelectorAll("section[id]"));
